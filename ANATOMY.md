@@ -9,7 +9,7 @@ Milkdown browser editor plus a local Express server, as npm workspaces. Source:
 - Editor: TypeScript 5, Vite 5, Milkdown 7 and ProseMirror. Yjs 13 and Hocuspocus 2 for collaboration; IndexedDB for local Yjs state.
 - Server: Express 5, `ws` 8, and SQLite through `better-sqlite3` 12. Run with `tsx` 4. Node types target Node 20; no engine pin.
 - Validation: `zod` 3.
-- S3 media adapter: AWS SDK 3, in the manifest only. No account is connected.
+- S3 snapshot upload: AWS SDK 3 in `server/snapshot.ts`. Off unless `SNAPSHOT_S3_BUCKET` is set; no account is connected.
 
 ## Map
 
@@ -25,12 +25,13 @@ Milkdown browser editor plus a local Express server, as npm workspaces. Source:
 ```mermaid
 flowchart LR
   conq["Conquistador"] -->|starts on 127.0.0.1| server["Express server<br/>server/index.ts"]
-  conq -->|POST /documents/:slug/ops, events/pending| agentr["Agent and bridge routes<br/>server/agent-routes.ts, server/bridge.ts"]
+  conq -->|findings: POST /documents/:slug/ops| docapi["Document API<br/>server/routes.ts"]
+  conq -->|/api/agent/:slug/events/pending| agentr["Agent and bridge routes<br/>server/agent-routes.ts, server/bridge.ts"]
   editor["Browser editor<br/>src/editor/, src/ui/"] -->|approval stamp| review["Review routes<br/>server/conquistador-review.ts"]
   editor <-->|Yjs over /ws| collab["Collaboration, Hocuspocus<br/>server/collab.ts"]
   editor --> idb[("IndexedDB<br/>local Yjs state")]
-  server --> agentr & review & collab
-  agentr --> engine["Document engine<br/>server/document-engine.ts"]
+  server --> docapi & agentr & review & collab
+  docapi & agentr --> engine["Document engine<br/>server/document-engine.ts"]
   engine & review & collab --> db[("SQLite<br/>server/db.ts")]
   sdk["SDK workspaces<br/>packages/"] -->|re-export| server
 ```
