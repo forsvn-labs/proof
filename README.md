@@ -1,14 +1,25 @@
 # Proof SDK (FORSVN fork)
 
-This is the FORSVN fork of [Proof SDK](https://github.com/EveryInc/proof-sdk). It adds the
-[Conquistador review](docs/conquistador-review.md) panel and routes, binds to `127.0.0.1`, and
-carries a `package-lock.json`. See [NOTICE](NOTICE). The upstream MIT license applies.
+Use this FORSVN fork of [Proof SDK](https://github.com/EveryInc/proof-sdk) to
+edit Markdown with an agent on your computer. The [Conquistador review
+panel and routes](docs/conquistador-review.md) let you preview a draft and
+record approval for its exact text. The server listens on `127.0.0.1`.
 
-Proof SDK is the open-source editor, collaboration server, provenance model, and agent HTTP bridge that power collaborative documents in Proof.
+For the hosted product, use [Proof](https://proofeditor.ai) by [Every](https://every.to).
 
-If you want the hosted product, use [Proof](https://proofeditor.ai). Hosted Proof is made by [Every](https://every.to).
+## Quick start
 
-Project records: [VISION.md](VISION.md), [USAGE.md](USAGE.md), [PROGRESS.md](PROGRESS.md), and [ANATOMY.md](ANATOMY.md). Supporting: [DESIGN.md](DESIGN.md), [TASTE.md](TASTE.md), and [CHANGELOG.md](CHANGELOG.md).
+1. Use Node.js 22 or 24 and npm. Run `npm ci` in the repository root.
+2. Run `npm run build` to create the editor for document links.
+3. Run `npm run serve`. Wait for `listening on http://127.0.0.1:4000`.
+4. In a second terminal, run `npm run demo:agent`. Look for `"commentPosted": true`.
+5. Open the printed `shareUrl`. Find the comment on **stronger opening**.
+
+## Explore
+
+- [Use the editor and agent](FEATURES.md) · [Check release status](CHANGELOG.md)
+- [Our mission](VISION.md) · [Latest work](PROGRESS.md)
+- [System map](ANATOMY.md) · [Design rules](DESIGN.md) · [Original files](BINARY.md)
 
 ## What Is Included
 
@@ -31,29 +42,21 @@ Project records: [VISION.md](VISION.md), [USAGE.md](USAGE.md), [PROGRESS.md](PRO
 
 ## Local Development
 
-Requirements:
-
-- Node.js 18+
-
-Install dependencies:
+Use the [quick start](#quick-start) for the locked dependencies and local
+server. To update dependencies and the npm lockfile, run:
 
 ```bash
 npm install
 ```
 
-Start the editor:
+Start the live editor for development:
 
 ```bash
 npm run dev
 ```
 
-Start the local server:
-
-```bash
-npm run serve
-```
-
-The default setup serves the editor on `http://localhost:3000` and the API/server on `http://localhost:4000`.
+Vite serves the editor on `http://localhost:3000`. Keep `npm run serve`
+running on `http://127.0.0.1:4000`. Rebuild to update the editor at `/d/:slug`.
 
 ## Core Routes
 
@@ -93,12 +96,18 @@ npm test
 
 ## Docs
 
-- `AGENT_CONTRACT.md`
-- `docs/agent-docs.md`
-- `docs/proof.SKILL.md`
-- `docs/adr/2026-03-proof-sdk-public-core.md`
+- [Agent contract](AGENT_CONTRACT.md)
+- [Agent reference](docs/agent-docs.md)
+- [Proof skill](docs/proof.SKILL.md)
+- [Public SDK boundaries](docs/adr/2026-03-proof-sdk-public-core.md)
+
+## Contributing
+
+Report problems in the [fork’s issue tracker](https://github.com/forsvn-labs/proof/issues).
+Include steps to reproduce the problem with a sample draft. For code changes,
+run `npm test` and `npm run build`. Describe the result in your pull request.
 
 ## License
 
-- Code: `MIT` in `LICENSE`
-- Trademark guidance: `TRADEMARKS.md`
+The upstream [MIT license](LICENSE) applies. See the [notice](NOTICE) and
+[trademark rules](TRADEMARKS.md).
