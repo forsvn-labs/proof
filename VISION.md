@@ -12,7 +12,8 @@ in its channel, and know when an edit has cleared their approval.
 
 ## Our mission
 
-Maintain a local, inspectable document editor and agent bridge with the FORSVN
+Writers review agent suggestions locally and approve exact text.
+We maintain an inspectable local editor and agent bridge with the FORSVN
 Conquistador review integration.
 
 ## What we choose
@@ -20,5 +21,5 @@ Conquistador review integration.
 We choose approval of one exact text over approval that survives edits.
 The reviewer must see the new words before they can approve them.
 
-- Preserve upstream MIT attribution and trademark boundaries.
+- Keep the FORSVN fork label and upstream MIT attribution. Respect upstream trademarks.
 - Suggestions and review do not independently authorize publication or canonical verdict changes.
