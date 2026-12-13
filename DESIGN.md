@@ -122,8 +122,8 @@ to the document. See the [earlier design](https://github.com/forsvn-labs/proof/b
 
 | Date | Decision | Why | Source |
 | --- | --- | --- | --- |
+| 2026-12-13 | Keep local review and approval of exact text. | Writers need to know which words they approved. | Owner · [Vision](VISION.md#our-mission) |
+| 2026-12-13 | Keep the FORSVN fork label and upstream attribution. | Readers must be able to distinguish this fork from hosted Proof. | Owner · [Trademark rules](TRADEMARKS.md) |
 | 2026-10-03 | Hide Share and agent buttons in review sessions. | Review is local and uses one agent through the bridge. | [dec5d95](https://github.com/forsvn-labs/proof/commit/dec5d95) |
 | 2026-10-03 | Show front matter as one quiet line. | Not recorded. | [e5753a2](https://github.com/forsvn-labs/proof/commit/e5753a2) |
 | 2026-10-03 | Fold the LinkedIn preview at 150 characters. | Match `conquistador check`. | [747e783](https://github.com/forsvn-labs/proof/commit/747e783) |
-
-**Open question:** Does the fork need its own name or mark? If so, create a Doop canvas for it.

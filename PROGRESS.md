@@ -2,13 +2,13 @@
 
 ## 2026-12-13
 
-**Shipped:** Nothing shipped today. The new project guides are ready for review.
+**Shipped:** Nothing shipped today. The owner approved the [vision](VISION.md#our-mission), the [fork label and upstream attribution](DESIGN.md#taste-and-rationale), and the priority below.
 
 **For people:** You can follow a sample draft from the first comment to approval. The guide explains why a small edit can clear the stamp.
 
-**Next:** The project owner should choose a specific change to this fork or an update from upstream before we add features.
+**Next:** Before we add features, the project owner will select one change to the fork or one update to integrate from upstream.
 
-**Blocked:** We need that choice from the owner. Maintainers also need release or deployment evidence before they can announce either.
+**Blocked:** The specific change is still open. Maintainers need release or deployment evidence before they can announce either.
 
 **Proof:** [Review guide](FEATURES.md#approve-the-exact-text) · [Release status](CHANGELOG.md#unreleased)
 
