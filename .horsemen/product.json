@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "id": "proof",
+  "name": "Proof",
+  "workspace": {
+    "id": "forsvn",
+    "name": "FORSVN",
+    "owner": "forsvn-labs"
+  },
+  "color": "#a81179"
+}
