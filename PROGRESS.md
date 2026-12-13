@@ -1,12 +1,25 @@
 # Progress
 
-Next action: Choose a specific fork change or upstream integration before adding
-features. Owner: unknown.
+## 2026-12-13
 
-## Next
+**Shipped:** Nothing shipped today. The new project guides are ready for review.
 
-- Verify a package release or hosted deployment before claiming one. None is recorded; see [CHANGELOG.md](CHANGELOG.md).
+**For people:** You can follow a sample draft from the first comment to approval. The guide explains why a small edit can clear the stamp.
 
-## Shipped
+**Next:** The project owner should choose a specific change to this fork or an update from upstream before we add features.
 
-- 2026-12-04: Design records follow the design-home rule: DESIGN.md in the design.md format and TASTE.md. [PR #8](https://github.com/forsvn-labs/proof/pull/8)
+**Blocked:** We need that choice from the owner. Maintainers also need release or deployment evidence before they can announce either.
+
+**Proof:** [Review guide](FEATURES.md#approve-the-exact-text) · [Release status](CHANGELOG.md#unreleased)
+
+## 2026-12-04
+
+**Shipped:** Internal work: the design records now separate the rules for the editor from the reasons behind them.
+
+**For people:** Contributors can look up the panel’s colors and spacing in the design.md format. The [design notes](DESIGN.md#taste-and-rationale) explain the choices.
+
+**Next:** Not recorded
+
+**Blocked:** Not recorded
+
+**Proof:** [PR #8](https://github.com/forsvn-labs/proof/pull/8)
